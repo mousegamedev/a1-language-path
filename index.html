@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pan Polski A1 · Learning Path</title>
+    <meta name="claude:search" content="A Duolingo-style course for learning Polish at A1 level, following lessons 1–14 of the Pan Polski textbook. Learners follow a winding path of short lessons with picture choices, listening, sentence building, fill-in-the-blanks, verb tables, conversations and stories, plus spaced-repetition reviews. Includes number, clock and alphabet trainers, XP and streaks." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#58cc02" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="A1 Path" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦬</text></svg>" />
+    <script>
+      // If the app crashes, show why instead of a blank page.
+      (function () {
+        function show(msg) {
+          var el = document.getElementById('app');
+          if (!el || el.childElementCount) return;
+          el.innerHTML = '<div style="padding:24px;font:16px system-ui;color:#c00"><b>The app could not start.</b><br>' + String(msg).replace(/[<>&]/g, '') + '</div>';
+        }
+        window.addEventListener('error', function (e) { show(e.message + (e.filename ? ' @ ' + e.filename + ':' + e.lineno : '')); });
+        window.addEventListener('unhandledrejection', function (e) { show(e.reason); });
+        setTimeout(function () { show('Nothing rendered after 6 seconds (script did not load).'); }, 6000);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
